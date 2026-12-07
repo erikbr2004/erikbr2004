@@ -34,12 +34,15 @@ galaxy_arms:
     items:
       - "TypeScript"
       - "JavaScript"
+      - "React"
       - "React Native"
   - name: "Databases"
     color: "dendrite_violet"
     items:
       - "SQL"
       - "PostgreSQL"
+      - "SQL Server"
+      - "MySQL"
 
 # Featured projects shown as constellation stars
 # Each project needs:
